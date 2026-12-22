@@ -1,0 +1,68 @@
+/* Prisma · bloco de acesso + tela pós-login (escopo .tpl-auth) */
+.tpl-auth .auth-form-side { background: radial-gradient(80% 60% at 100% 0%, var(--accent-softer), transparent 60%); }
+.tpl-auth .auth-box h2 { font-size: calc(clamp(2rem, 3.4vw, 2.8rem) * var(--display-scale)); }
+.tpl-auth .auth-visual h1 { font-size: calc(clamp(2.4rem, 4.6vw, 4.2rem) * var(--display-scale)); }
+
+.tpl-auth .ath-home { position: relative; isolation: isolate; min-height: 100vh; overflow: hidden; padding: 0 var(--gutter) 56px; }
+.tpl-auth .ath-home .aurora { z-index: -1; }
+.tpl-auth .ath-top {
+  position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; height: 84px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.tpl-auth .ath-chip {
+  display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px; border-radius: 99px;
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2);
+  background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(12px);
+}
+.tpl-auth .ath-user { display: flex; align-items: center; gap: 10px; padding: 4px 4px 4px 6px; border-radius: 99px; background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(12px); }
+.tpl-auth .ath-user > span { display: grid; line-height: 1.2; font-size: 0.86rem; }
+.tpl-auth .ath-user small { color: var(--muted); font-size: 0.74rem; }
+
+.tpl-auth .ath-hero { position: relative; z-index: 1; max-width: 860px; margin: clamp(40px, 8vw, 96px) auto clamp(40px, 6vw, 72px); display: grid; justify-items: center; text-align: center; gap: 22px; }
+.tpl-auth .ath-hero h1 { font-size: calc(clamp(2.8rem, 7vw, 5.8rem) * var(--display-scale)); line-height: var(--display-lh); }
+.tpl-auth .ath-hero > p { font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: var(--ink-2); max-width: 600px; }
+.tpl-auth .ath-hero .hero-actions { justify-content: center; }
+.tpl-auth .ath-last { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; color: var(--muted); }
+
+.tpl-auth .ath-grid { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 18px; align-items: start; }
+.tpl-auth .ath-card {
+  display: grid; gap: 16px; padding: 22px; border-radius: var(--r-xl);
+  background: color-mix(in oklab, var(--surface) 78%, transparent); border: 1px solid var(--glass-line);
+  backdrop-filter: blur(18px) saturate(150%); box-shadow: var(--shadow-lg);
+  animation: hero-in 1s var(--ease) 0.35s both;
+}
+.tpl-auth .ath-card:nth-child(2) { animation-delay: 0.45s; }
+.tpl-auth .ath-card:nth-child(3) { animation-delay: 0.55s; }
+.tpl-auth .ath-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tpl-auth .ath-card h2 { font-size: calc(1.35rem * var(--display-scale)); text-transform: none; letter-spacing: -0.02em; }
+.tpl-auth .ath-card ul { display: grid; gap: 4px; }
+.tpl-auth .ath-card li { display: flex; align-items: center; gap: 12px; padding: 10px; margin: 0 -10px; border-radius: 14px; transition: background 0.2s; }
+.tpl-auth .ath-card li:hover { background: var(--accent-softer); }
+.tpl-auth .ath-card li > span:not([class]), .tpl-auth .ath-card li > div { flex: 1; min-width: 0; display: grid; gap: 2px; line-height: 1.35; }
+.tpl-auth .ath-card li b { font-weight: 600; font-size: 0.92rem; }
+.tpl-auth .ath-card li small { color: var(--muted); font-size: 0.8rem; }
+.tpl-auth .ath-recent li > div .progress { margin-top: 6px; height: 5px; }
+.tpl-auth .ath-recent-icon, .tpl-auth .ath-device, .tpl-auth .ath-check-icon {
+  width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; flex: none;
+  background: var(--grad-soft); color: var(--accent-ink); border: 1px solid var(--accent-line);
+}
+.tpl-auth .ath-check-icon, .tpl-auth .ath-device { width: 38px; height: 38px; border-radius: 12px; }
+.tpl-auth .ath-recent .icon-button { color: var(--accent); }
+.tpl-auth .ath-score { font-family: var(--display); font-size: 1.5rem; letter-spacing: -0.03em; }
+.tpl-auth .ath-score.good { color: var(--success); }
+.tpl-auth .ath-score.low { color: var(--warning); }
+.tpl-auth .ath-meter { height: 6px; border-radius: 99px; background: var(--surface-3); overflow: hidden; }
+.tpl-auth .ath-meter i { display: block; height: 100%; border-radius: inherit; background: var(--grad); transition: width 0.6s var(--ease); }
+.tpl-auth .ath-sessions li.current .ath-device { background: var(--grad); color: var(--on-accent); border-color: transparent; }
+.tpl-auth .ath-note { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); font-size: 0.8rem; color: var(--muted); }
+.tpl-auth .ath-note svg { color: var(--success); flex: none; margin-top: 2px; }
+
+@media (max-width: 1080px) {
+  .tpl-auth .ath-grid { grid-template-columns: 1fr 1fr; }
+  .tpl-auth .ath-recent { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) {
+  .tpl-auth .ath-grid { grid-template-columns: 1fr; }
+  .tpl-auth .ath-chip, .tpl-auth .ath-user > span { display: none; }
+  .tpl-auth .ath-hero .btn { width: 100%; }
+}

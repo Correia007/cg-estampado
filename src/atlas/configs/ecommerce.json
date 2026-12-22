@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "templateId": "ecommerce",
+  "locale": "pt-BR",
+  "branding": {
+    "name": "CG Estampas",
+    "shortName": "CG",
+    "tagline": "Personalizados com identidade"
+  },
+  "theme": {
+    "mode": "dark",
+    "accent": "#D6AD58",
+    "accentText": "#0A0A0A",
+    "accent2": "#F5D58B",
+    "background": "#080808",
+    "surface": "#111111",
+    "text": "#FFFFFF",
+    "muted": "#A1A1A1",
+    "line": "#ffffff1a",
+    "font": "luxury",
+    "radius": 18
+  },
+  "content": {
+    "logo": "/__l5e/assets-v1/2e5092d3-f5df-4729-ad81-dd6a6474e214/cg-logo.png",
+    "whatsapp": "5544999911430",
+    "waMessageDefault": "Olá! Conheci a CG Estampas pelo site e gostaria de solicitar um orçamento. Poderiam me passar mais informações?",
+    "waMessageItem": "Olá! Conheci a CG Estampas pelo site e gostaria de solicitar um orçamento para {item}. Poderiam me passar mais informações?",
+    "waMissing": "Abrimos o nosso Instagram oficial. Envie uma mensagem contando o que você quer personalizar.",
+    "instagram": "https://www.instagram.com/c.g_estampas_personalizados/",
+    "instagramHandle": "@c.g_estampas_personalizados",
+    "navHome": "Início",
+    "navProducts": "Produtos",
+    "navAbout": "Sobre nós",
+    "navGallery": "Galeria",
+    "navContact": "Contato",
+    "ctaQuote": "Solicitar orçamento",
+    "heroBadge": "Personalizados feitos sob medida",
+    "headline": "Transformamos suas ideias em *presentes especiais.*",
+    "description": "Personalizamos momentos, presentes e produtos com criatividade, carinho e qualidade.",
+    "cta": "Conheça nossos produtos",
+    "ctaSecondary": "Solicite seu orçamento",
+    "heroImage": "/__l5e/assets-v1/4c78e446-3596-4ae8-a0d5-54a85958ec28/brand-mug.jpg",
+    "heroAlt": "Caneca personalizada com a identidade CG Estampas",
+    "heroCardTitle": "Canecas personalizadas",
+    "heroCardText": "Sua ideia, a nossa próxima criação",
+    "categoriesEyebrow": "Catálogo",
+    "categoriesTitle": "Escolha o que você quer *personalizar.*",
+    "categoriesText": "Cada peça é produzida a partir da sua ideia: uma foto, um nome, uma frase ou uma arte criada do zero.",
+    "categoryCta": "Solicitar orçamento",
+    "featuredEyebrow": "Destaques",
+    "featuredTitle": "Trabalhos com *identidade.*",
+    "featuredText": "Fotografias originais dos nossos trabalhos. Cada estampa conta uma história.",
+    "featuredCta": "Quero uma caneca personalizada",
+    "galleryEyebrow": "Galeria",
+    "galleryTitle": "Canecas *Personalizadas*",
+    "galleryText": "Conheça nossas canecas nas fotografias originais. Amplie para observar os detalhes e escolha a referência para sua personalização.",
+    "galleryHint": "Clique para ampliar. Navegue pelas setas ou deslize no celular.",
+    "aboutEyebrow": "Sobre a CG Estampas",
+    "aboutTitle": "Mais do que produtos, criamos *presentes especiais.*",
+    "aboutText": "A CG Estampas transforma ideias em produtos personalizados, criando peças especiais para presentear, celebrar momentos e expressar sua criatividade.",
+    "aboutImage": "/__l5e/assets-v1/7cc0ca2f-71b6-4f78-98e0-e3b0b529fc8d/shirt-jiujitsu.jpg",
+    "aboutAlt": "Camiseta personalizada Jiu-Jitsu enviada pela CG Estampas",
+    "aboutCta": "Falar com a CG",
+    "stepsEyebrow": "Como funciona",
+    "stepsTitle": "Do primeiro contato ao *presente pronto.*",
+    "stepsText": "Três passos simples, sem formulário e sem cadastro: tudo acontece na conversa pelo WhatsApp.",
+    "finalTitle": "Tem uma ideia? *Vamos transformar em realidade.*",
+    "finalText": "Conte o que você imaginou e receba um orçamento personalizado, feito para o seu presente.",
+    "finalCta": "Personalize seu pedido pelo WhatsApp",
+    "contactEyebrow": "Contato",
+    "contactTitle": "Fale direto com a *CG Estampas.*",
+    "contactText": "Orçamentos, dúvidas e acompanhamento do pedido são feitos pelo WhatsApp e pelo Instagram.",
+    "contactWhatsTitle": "WhatsApp",
+    "contactWhatsText": "Atendimento e orçamentos pelo número oficial da CG Estampas.",
+    "contactInstaTitle": "Instagram",
+    "contactInstaText": "Veja as peças que já produzimos e acompanhe as novidades.",
+    "footerText": "A CG Estampas transforma ideias em produtos personalizados, criando peças especiais para presentear, celebrar momentos e expressar sua criatividade.",
+    "footerNavLabel": "Navegação",
+    "footerCategoriesLabel": "Categorias",
+    "footerContactLabel": "Contato",
+    "footerCta": "Solicitar orçamento",
+    "floatingCta": "Orçamento no WhatsApp",
+    "rights": "Todos os direitos reservados.",
+    "waMissingItem": "Abrimos o nosso Instagram oficial. Envie uma mensagem dizendo que quer personalizar: {item}.",
+    "stepsTextNoWa": "Três passos simples, sem formulário e sem cadastro: tudo acontece na conversa com a CG Estampas.",
+    "finalCtaNoWa": "Personalize seu pedido pelo Instagram",
+    "contactTextNoWa": "Orçamentos, dúvidas e acompanhamento do pedido são feitos por mensagem no Instagram oficial.",
+    "contactWhatsTitleNoWa": "Orçamentos",
+    "contactWhatsTextNoWa": "Envie sua ideia por mensagem no Instagram oficial e receba o orçamento.",
+    "floatingCtaNoWa": "Orçamento pelo Instagram",
+    "footerQuote": "Orçamentos pelo WhatsApp",
+    "footerQuoteNoWa": "Orçamentos pelo Instagram"
+  },
+  "collections": {
+    "highlights": [
+      {
+        "id": "h1",
+        "title": "Personalização sob medida",
+        "description": "A partir da sua foto, frase ou arte",
+        "icon": "brush"
+      },
+      {
+        "id": "h2",
+        "title": "Atendimento direto",
+        "description": "Conversa e orçamento direto com a gente",
+        "icon": "chat"
+      },
+      {
+        "id": "h3",
+        "title": "Peças para presentear",
+        "description": "Datas especiais, eventos e lembranças",
+        "icon": "gift"
+      }
+    ],
+    "categories": [
+      {
+        "id": "c1",
+        "title": "Canecas personalizadas",
+        "tag": "Mais pedidas",
+        "description": "Canecas para o café da manhã, o escritório e as datas especiais, com nomes, frases, fotos e artes exclusivas.",
+        "image": "/__l5e/assets-v1/688f011a-8b83-4341-901b-871c759ed887/mug-1.jpg"
+      },
+      {
+        "id": "c2",
+        "title": "Camisetas personalizadas",
+        "description": "Camisetas para aniversários, equipes, famílias e presentes, com estampa criada a partir da sua ideia.",
+        "image": "/__l5e/assets-v1/7cc0ca2f-71b6-4f78-98e0-e3b0b529fc8d/shirt-jiujitsu.jpg"
+      },
+      {
+        "id": "c3",
+        "title": "Bonés personalizados",
+        "description": "Bonés com estampa ou bordado para completar o look e presentear com personalidade.",
+        "image": ""
+      },
+      {
+        "id": "c4",
+        "title": "Almofadas personalizadas",
+        "description": "Almofadas com fotos, frases e artes que transformam o sofá em memória afetiva.",
+        "image": ""
+      },
+      {
+        "id": "c5",
+        "title": "Nécessaires",
+        "description": "Nécessaires para viagem e presente, com nome, iniciais ou arte personalizada.",
+        "image": ""
+      },
+      {
+        "id": "c6",
+        "title": "T-shirts",
+        "description": "T-shirts de modelagem confortável com estampa exclusiva, do uso diário ao presente.",
+        "image": ""
+      },
+      {
+        "id": "c7",
+        "title": "Outros personalizados",
+        "description": "Chaveiros, garrafas, kits, azulejos e o que a sua ideia pedir. Conte o que você imaginou e a gente avalia a produção.",
+        "image": ""
+      }
+    ],
+    "featured": [
+      {
+        "id": "f1",
+        "title": "Caneca personalizada · 01",
+        "tag": "TRABALHO REAL",
+        "description": "Uma referência original para inspirar sua personalização.",
+        "image": "/__l5e/assets-v1/688f011a-8b83-4341-901b-871c759ed887/mug-1.jpg"
+      },
+      {
+        "id": "f2",
+        "title": "Caneca personalizada · 02",
+        "tag": "TRABALHO REAL",
+        "description": "Veja os detalhes da estampa na fotografia original.",
+        "image": "/__l5e/assets-v1/e63a72f9-258f-424f-b385-ec07fb388013/mug-2.jpg"
+      },
+      {
+        "id": "f3",
+        "title": "Caneca personalizada · 03",
+        "tag": "TRABALHO REAL",
+        "description": "Escolha esta referência e conte a sua ideia.",
+        "image": "/__l5e/assets-v1/ab8b7605-e7a7-4081-9a08-60b550e78761/mug-3.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "id": "mug-1",
+        "title": "Caneca personalizada · 01",
+        "image": "/__l5e/assets-v1/688f011a-8b83-4341-901b-871c759ed887/mug-1.jpg",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "id": "mug-2",
+        "title": "Caneca personalizada · 02",
+        "image": "/__l5e/assets-v1/e63a72f9-258f-424f-b385-ec07fb388013/mug-2.jpg",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "id": "mug-3",
+        "title": "Caneca personalizada · 03",
+        "image": "/__l5e/assets-v1/ab8b7605-e7a7-4081-9a08-60b550e78761/mug-3.jpg",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "id": "mug-4",
+        "title": "Caneca personalizada · 04",
+        "image": "/__l5e/assets-v1/3a32cfab-938f-48bf-bd4b-69191063d21f/mug-4.jpg",
+        "width": 1600,
+        "height": 1600
+      },
+      {
+        "id": "mug-5",
+        "title": "Caneca personalizada · 05",
+        "image": "/__l5e/assets-v1/3f10cfb0-ece5-490c-a35b-d4068e799d94/mug-5.jpg",
+        "width": 1408,
+        "height": 1760
+      },
+      {
+        "id": "mug-6",
+        "title": "Caneca personalizada · 06",
+        "image": "/__l5e/assets-v1/7c8b41c6-da89-4222-bc15-01c8a87550aa/mug-6.jpg",
+        "width": 1408,
+        "height": 1760
+      },
+      {
+        "id": "mug-7",
+        "title": "Caneca CG Estampas · 07",
+        "image": "/__l5e/assets-v1/4c78e446-3596-4ae8-a0d5-54a85958ec28/brand-mug.jpg",
+        "width": 1595,
+        "height": 800
+      }
+    ],
+    "aboutPoints": [
+      "Criação a partir da sua foto, frase ou arte",
+      "Peças escolhidas para presentear e celebrar",
+      "Atendimento próximo, do orçamento à entrega",
+      "Produção para presentes, eventos e uso pessoal"
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Escolha seu produto",
+        "description": "Caneca, camiseta, boné, almofada, nécessaire, t-shirt ou outro personalizado."
+      },
+      {
+        "id": "s2",
+        "title": "Conte sua ideia e personalize",
+        "description": "Envie a foto, a frase ou a arte que você imaginou. A gente orienta o que funciona melhor na peça."
+      },
+      {
+        "id": "s3",
+        "title": "Solicite seu orçamento",
+        "description": "Você recebe o orçamento e combina todos os detalhes direto com a CG Estampas."
+      }
+    ],
+    "shirts": [
+      {
+        "id": "shirt-1",
+        "title": "Camiseta · Fé",
+        "image": "/__l5e/assets-v1/449b9912-1ed5-41ee-9c0b-8046fb325c76/shirt-faith.jpg"
+      },
+      {
+        "id": "shirt-2",
+        "title": "Camiseta · Enfermagem",
+        "image": "/__l5e/assets-v1/8064683c-dfcf-4d43-ac2b-f93e8a6891dd/shirt-nursing.jpg"
+      },
+      {
+        "id": "shirt-3",
+        "title": "Camiseta · Jiu-Jitsu",
+        "image": "/__l5e/assets-v1/7cc0ca2f-71b6-4f78-98e0-e3b0b529fc8d/shirt-jiujitsu.jpg"
+      }
+    ]
+  }
+}
